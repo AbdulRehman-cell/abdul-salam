@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>abdul-salam | Video Editor Portfolio</title>
+  <meta name="description" content="Portfolio of Abdul-Salam, professional video editor. Watch showreel, view case studies, and get in touch.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar" id="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">abdul-<span>salam</span></a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <span class="hamburger"></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>
+          Hi, I’m <span class="accent">Abdul-Salam</span>.<br>
+          Professional Video Editor.
+        </h1>
+        <p>
+          Transforming raw footage into unforgettable stories.<br>
+          Let’s make your brand stand out with cinematic edits, seamless transitions, and a passion for visual storytelling.
+        </p>
+        <div class="hero-buttons">
+          <a href="portfolio.html" class="btn primary">View Portfolio</a>
+          <a href="contact.html" class="btn secondary">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://picsum.photos/800/500?random=11" alt="Abdul-Salam video editor at work" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="trusted-by">
+    <div class="container">
+      <h2>Trusted By Brands & Creators</h2>
+      <div class="brands">
+        <img src="https://picsum.photos/120/50?random=100" alt="Brand 1 logo" />
+        <img src="https://picsum.photos/120/50?random=101" alt="Brand 2 logo" />
+        <img src="https://picsum.photos/120/50?random=102" alt="Brand 3 logo" />
+        <img src="https://picsum.photos/120/50?random=103" alt="Brand 4 logo" />
+      </div>
+    </div>
+  </section>
+
+  <section class="showreel" aria-label="Featured Showreel">
+    <div class="container">
+      <h2>Featured Showreel</h2>
+      <div class="showreel-video">
+        <div class="video-thumbnail" id="showreel-thumb">
+          <img src="https://picsum.photos/800/450?random=48" alt="Showreel thumbnail">
+          <button class="play-button" aria-label="Play Showreel" id="play-showreel">
+            <svg width="56" height="56" viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#4743FF" opacity="0.9"/><polygon points="22,17 40,28 22,39" fill="#fff"/></svg>
+          </button>
+        </div>
+        <div class="modal" id="showreel-modal" aria-modal="true" role="dialog" tabindex="-1">
+          <div class="modal-content">
+            <button class="modal-close" aria-label="Close video" id="close-showreel">&times;</button>
+            <video controls poster="https://picsum.photos/800/450?random=48" style="width:100%;border-radius:1rem;">
+              <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+              Your browser does not support the video.
+            </video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="recent-projects" id="projects">
+    <div class="container">
+      <h2>Recent Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="https://picsum.photos/400/250?random=23" alt="Music Video Project">
+          <div class="card-content">
+            <h3>Music Video Magic</h3>
+            <p>Upbeat edits, smooth color grading, and impactful transitions for a rising artist’s latest hit.</p>
+            <a href="portfolio.html#music-video" class="card-link">See Details →</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="https://picsum.photos/400/250?random=19" alt="Corporate Film Project">
+          <div class="card-content">
+            <h3>Corporate Storytelling</h3>
+            <p>Brand film for a startup, balancing professionalism with a human touch and creative overlays.</p>
+            <a href="portfolio.html#brand-film" class="card-link">See Details →</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="https://picsum.photos/400/250?random=20" alt="YouTube Vlog Editing">
+          <div class="card-content">
+            <h3>Vlog Channel Vibes</h3>
+            <p>Snappy edits, kinetic text, and authentic pacing for a popular YouTube creator.</p>
+            <a href="portfolio.html#vlog-series" class="card-link">See Details →</a>
+          </div>
+        </div>
+      </div>
+      <div class="align-center" style="margin-top:2rem;">
+        <a href="portfolio.html" class="btn secondary">See All Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" aria-label="Video Editing Skills">
+    <div class="container">
+      <h2>My Editing Toolkit</h2>
+      <div class="skills-list">
+        <div class="skill">
+          <svg width="36" height="36" fill="none" stroke="#4743FF" stroke-width="2"><rect x="4" y="10" width="28" height="16" rx="4" stroke="#4743FF" stroke-width="2" fill="#ecebfa"/><rect x="12" y="6" width="12" height="24" rx="2" stroke="#343267" stroke-width="1.8" fill="#d7d5f7"/></svg>
+          <span>Video Editing (Premiere Pro, Final Cut Pro)</span>
+        </div>
+        <div class="skill">
+          <svg width="36" height="36" fill="none" stroke="#4743FF" stroke-width="2"><circle cx="18" cy="18" r="16" fill="#ecebfa"/><path d="M18 9v12l7 5" stroke="#343267" stroke-width="2.2" stroke-linecap="round"/></svg>
+          <span>Motion Graphics & Effects</span>
+        </div>
+        <div class="skill">
+          <svg width="36" height="36" fill="none" stroke="#4743FF" stroke-width="2"><rect x="8" y="8" width="20" height="20" rx="7" fill="#ecebfa"/><path d="M14 18h8" stroke="#343267" stroke-width="2.2" stroke-linecap="round"/></svg>
+          <span>Color Correction & Grading</span>
+        </div>
+        <div class="skill">
+          <svg width="36" height="36" fill="none" stroke="#4743FF" stroke-width="2"><rect x="6" y="12" width="24" height="14" rx="4" fill="#ecebfa"/><path d="M12 19h12" stroke="#343267" stroke-width="2.2" stroke-linecap="round"/></svg>
+          <span>Sound Design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">abdul-<span>salam</span></a>
+        <p class="footer-desc">Copyright &copy; 2024 Abdul-Salam. All rights reserved.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="portfolio.html">Portfolio</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-social">
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube" class="social-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#ff3737"/><polygon points="10,8 16,12 10,16" fill="#fff"/></svg>
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24"><radialGradient id="a" cx="50%" cy="50%" r="60%"><stop stop-color="#f9ce34"/><stop offset="0.45" stop-color="#ee2a7b"/><stop offset="0.72" stop-color="#6228d7"/></radialGradient><rect width="24" height="24" rx="6" fill="url(#a)"/><circle cx="12" cy="12" r="5" fill="#fff" opacity="0.4"/><circle cx="18" cy="6" r="1" fill="#fff"/></svg>
+        </a>
+        <a href="mailto:abdulsalam.video@gmail.com" aria-label="Email" class="social-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24"><rect width="24" height="24" rx="5" fill="#4743FF"/><path d="M4 7.5v9a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 16.5v-9A1.5 1.5 0 0 0 18.5 6h-13A1.5 1.5 0 0 0 4 7.5zm2.4.85 5.51 4.13c.14.1.31.1.45 0l5.51-4.13" stroke="#fff" stroke-width="1.3" fill="none"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
